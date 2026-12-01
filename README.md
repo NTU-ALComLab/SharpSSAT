@@ -55,6 +55,22 @@ Run `SharpSSAT` to see more available options.
     url       = {https://doi.org/10.24963/ijcai.2024/206},
   }
   ```
+
+* [FMCAD'26 paper](https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_64):
+  ```
+  @inproceedings{Ng_Chuang_Jiang_game_2026,
+    title     = {Stochastic {B}oolean Satisfiability for Two-Player Sequential Games under Uncertainty},
+    author    = {Ng, Chi-Kit and Chuang, Chih-Hsiang and Jiang, Jie-Hong R.},
+    booktitle = {Proceedings of the 26th Conference on Formal Methods in Computer-Aided Design -- {FMCAD} 2026},
+    publisher = {TU Wien Academic Press},
+    editor    = {Dutertre, Bruno and K{\"o}nighofer, Bettina},
+    pages     = {621--632},
+    year      = {2026},
+    month     = {9},
+    doi       = {10.34727/2026/isbn.978-3-85448-093-8_64},
+    url       = {https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_64},
+  }
+  ```
   
 ## Contact
 If you have any problems or suggestions, please create an issue or contact us at Che Cheng f11943097@ntu.edu.tw
